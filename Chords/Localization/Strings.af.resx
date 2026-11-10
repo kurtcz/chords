@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Nav_ShowChord" xml:space="preserve"><value>Wys akkoordkaart</value></data>
+  <data name="Nav_FindChord" xml:space="preserve"><value>Vind akkoordnaam</value></data>
+  <data name="Nav_Favorites" xml:space="preserve"><value>Gunsteling-akkoorde</value></data>
+  <data name="Nav_Circle" xml:space="preserve"><value>Kwintsirkel</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Instellings</value></data>
+  <data name="Nav_Toggle" xml:space="preserve"><value>Wys kieslys</value></data>
+  <data name="Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="No" xml:space="preserve"><value>Nee</value></data>
+  <data name="Find" xml:space="preserve"><value>Soek</value></data>
+  <data name="ChordType_Major" xml:space="preserve"><value>Majeur</value></data>
+  <data name="ShowChord_Partial" xml:space="preserve"><value>Laat onvolledige akkoorde toe</value></data>
+  <data name="Chord_Found" xml:space="preserve"><value>Akkoorde gevind:</value></data>
+  <data name="Chord_OtherSymbols" xml:space="preserve"><value>Ander simbole:</value></data>
+  <data name="Chord_Intervals" xml:space="preserve"><value>Intervalle van die akkoord:</value></data>
+  <data name="Chord_Notes" xml:space="preserve"><value>Note van die akkoord:</value></data>
+  <data name="Chord_Diagrams" xml:space="preserve"><value>Akkoorddiagramme:</value></data>
+  <data name="Chord_Results_One" xml:space="preserve"><value>{0} resultaat</value></data>
+  <data name="Chord_Results_Many" xml:space="preserve"><value>{0} resultate</value></data>
+  <data name="Chord_Invalid" xml:space="preserve"><value>{0} is nie 'n geldige akkoord nie</value></data>
+  <data name="Tip" xml:space="preserve"><value>Wenk:</value></data>
+  <data name="Tip_Play" xml:space="preserve"><value>Tik op 'n diagram om dit te hoor.</value></data>
+  <data name="Tip_Strum" xml:space="preserve"><value>Swiep sywaarts oor 'n diagram om dit snaar vir snaar aan te slaan.</value></data>
+  <data name="Tip_StrumPick" xml:space="preserve"><value>Sleep die plektrum onder 'n diagram om dit snaar vir snaar aan te slaan.</value></data>
+  <data name="Tip_Favorite" xml:space="preserve"><value>Hou 'n diagram ingedruk om dit by jou gunstelinge te voeg.</value></data>
+  <data name="Favorites_Empty" xml:space="preserve"><value>Jy het geen gunsteling-grepe nie.</value></data>
+  <data name="Favorites_Hint" xml:space="preserve"><value>Hou 'n greep ingedruk om dit by jou gunstelinge te voeg.</value></data>
+  <data name="Find_Strict" xml:space="preserve"><value>Streng modus</value></data>
+  <data name="Find_Loose" xml:space="preserve"><value>Los modus</value></data>
+  <data name="Find_NoChord" xml:space="preserve"><value>Geen akkoord gevind nie</value></data>
+  <data name="Settings_SystemLanguage" xml:space="preserve"><value>{0} (stelsel)</value></data>
+  <data name="Notation_English" xml:space="preserve"><value>Engels</value></data>
+  <data name="Notation_German" xml:space="preserve"><value>Duits</value></data>
+  <data name="Notation_Latin" xml:space="preserve"><value>Latyns</value></data>
+  <data name="Settings_BasicChords" xml:space="preserve"><value>Basies</value></data>
+  <data name="Settings_AllChords" xml:space="preserve"><value>Alle</value></data>
+  <data name="Settings_MaxFret" xml:space="preserve"><value>Hoogste fret:</value></data>
+  <data name="Settings_AllowBarre" xml:space="preserve"><value>Laat barré-akkoorde toe</value></data>
+  <data name="Settings_AllowSpecial" xml:space="preserve"><value>Laat akkoorde met gedempte hoë snare toe</value></data>
+  <data name="Settings_EasyOnly" xml:space="preserve"><value>Slegs maklike grepe</value></data>
+  <data name="Settings_Vertical" xml:space="preserve"><value>Vertikaal</value></data>
+  <data name="Settings_Horizontal" xml:space="preserve"><value>Horisontaal</value></data>
+  <data name="Settings_LeftHanded" xml:space="preserve"><value>Linkshandig (gespieëlde diagramme)</value></data>
+  <data name="Settings_ShowTips" xml:space="preserve"><value>Wys wenke</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="Theme_System" xml:space="preserve"><value>Soos toestel</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>Lig</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>Donker</value></data>
+  <data name="Settings_General" xml:space="preserve"><value>Algemeen</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Taal</value></data>
+  <data name="Settings_Instrument" xml:space="preserve"><value>Instrument</value></data>
+  <data name="Settings_Tuning" xml:space="preserve"><value>Stemming</value></data>
+  <data name="Settings_Notation" xml:space="preserve"><value>Notasie</value></data>
+  <data name="Settings_Diagrams" xml:space="preserve"><value>Diagramme</value></data>
+  <data name="Settings_Chords" xml:space="preserve"><value>Akkoorde</value></data>
+  <data name="Instrument_Guitar" xml:space="preserve"><value>Kitaar</value></data>
+  <data name="Instrument_Ukulele" xml:space="preserve"><value>Ukulele</value></data>
+  <data name="Instrument_Mandolin" xml:space="preserve"><value>Mandolien</value></data>
+  <data name="Instrument_BassGuitar" xml:space="preserve"><value>Baskitaar</value></data>
+  <data name="Instrument_Banjo" xml:space="preserve"><value>Banjo</value></data>
+  <data name="Nav_FindShape" xml:space="preserve"><value>Vind akkoord volgens greep</value></data>
+  <data name="Shape_Hint" xml:space="preserve"><value>Tik op die frette waar jou vingers die snare druk. Tik bo die kam om 'n snaar tussen oop (○) en gedemp (×) te wissel.</value></data>
+  <data name="Shape_Alternatives" xml:space="preserve"><value>Ook bekend as:</value></data>
+  <data name="Shape_TooFew" xml:space="preserve"><value>Speel minstens twee verskillende note</value></data>
+  <data name="Shape_Play" xml:space="preserve"><value>Speel</value></data>
+  <data name="Shape_Clear" xml:space="preserve"><value>Vee uit</value></data>
+  <data name="Nav_Key" xml:space="preserve"><value>Akkoorde in 'n toonsoort</value></data>
+  <data name="Nav_Progressions" xml:space="preserve"><value>Akkoordprogressies</value></data>
+  <data name="Scale_Major" xml:space="preserve"><value>Majeur</value></data>
+  <data name="Scale_Minor" xml:space="preserve"><value>Natuurlike mineur</value></data>
+  <data name="Scale_HarmonicMinor" xml:space="preserve"><value>Harmoniese mineur</value></data>
+  <data name="Scale_MelodicMinor" xml:space="preserve"><value>Melodiese mineur</value></data>
+  <data name="Scale_Dorian" xml:space="preserve"><value>Dories</value></data>
+  <data name="Scale_Phrygian" xml:space="preserve"><value>Frigies</value></data>
+  <data name="Scale_PhrygianDominant" xml:space="preserve"><value>Frigies dominant</value></data>
+  <data name="Scale_HungarianMinor" xml:space="preserve"><value>Hongaarse mineur</value></data>
+  <data name="Scale_DoubleHarmonicMajor" xml:space="preserve"><value>Dubbel harmonies (sigeuner-majeur)</value></data>
+  <data name="Scale_LydianDominant" xml:space="preserve"><value>Lidies dominant</value></data>
+  <data name="Scale_UkrainianDorian" xml:space="preserve"><value>Oekraïens Dories</value></data>
+  <data name="Scale_Altered" xml:space="preserve"><value>Gealtereer</value></data>
+  <data name="Scale_MajorPentatonic" xml:space="preserve"><value>Majeur pentatonies</value></data>
+  <data name="Scale_MinorPentatonic" xml:space="preserve"><value>Mineur pentatonies</value></data>
+  <data name="Scale_Blues" xml:space="preserve"><value>Blues</value></data>
+  <data name="Scale_Hirajoshi" xml:space="preserve"><value>Hirajoshi</value></data>
+  <data name="Scale_In" xml:space="preserve"><value>In</value></data>
+  <data name="Scale_Yo" xml:space="preserve"><value>Yo</value></data>
+  <data name="Scale_Kumoi" xml:space="preserve"><value>Kumoi</value></data>
+  <data name="Scale_Egyptian" xml:space="preserve"><value>Egipties</value></data>
+  <data name="Scale_Lydian" xml:space="preserve"><value>Lidies</value></data>
+  <data name="Scale_Mixolydian" xml:space="preserve"><value>Miksolidies</value></data>
+  <data name="Key_TabChords" xml:space="preserve"><value>Akkoorde van 'n toonsoort</value></data>
+  <data name="Key_TabDetect" xml:space="preserve"><value>Vind die toonsoort</value></data>
+  <data name="Key_ScaleNotes" xml:space="preserve"><value>Note van die toonleer:</value></data>
+  <data name="Key_Sevenths" xml:space="preserve"><value>Septiemakkoorde</value></data>
+  <data name="Pick_Root" xml:space="preserve"><value>Grondtoon</value></data>
+  <data name="Pick_ChordType" xml:space="preserve"><value>Akkoordtipe</value></data>
+  <data name="Pick_Bass" xml:space="preserve"><value>Basnoot</value></data>
+  <data name="Bass_Any" xml:space="preserve"><value>Enige</value></data>
+  <data name="Bass_Root" xml:space="preserve"><value>Dieselfde as grondtoon</value></data>
+  <data name="Layout_Inversion" xml:space="preserve"><value>Omkering – die laagste noot is nie die grondtoon nie</value></data>
+  <data name="Pick_Tonic" xml:space="preserve"><value>Tonika</value></data>
+  <data name="Pick_Scale" xml:space="preserve"><value>Toonleer</value></data>
+  <data name="Key_Add" xml:space="preserve"><value>Voeg akkoord by</value></data>
+  <data name="Key_DetectHint" xml:space="preserve"><value>Voeg die akkoorde van 'n liedjie by en die toep vind die toonsoorte waarin hulle pas. Tik op 'n toonsoort om sy akkoorde te sien.</value></data>
+  <data name="Key_NoChords" xml:space="preserve"><value>Voeg die akkoorde van 'n liedjie by</value></data>
+  <data name="Key_NoKey" xml:space="preserve"><value>Geen passende toonsoort nie</value></data>
+  <data name="Key_Progressions" xml:space="preserve"><value>Progressies in hierdie toonsoort</value></data>
+  <data name="Style_Pop" xml:space="preserve"><value>Pop</value></data>
+  <data name="Style_Rock" xml:space="preserve"><value>Rock</value></data>
+  <data name="Style_Jazz" xml:space="preserve"><value>Jazz</value></data>
+  <data name="Style_Blues" xml:space="preserve"><value>Blues</value></data>
+  <data name="Style_Classical" xml:space="preserve"><value>Klassiek</value></data>
+  <data name="Style_Flamenco" xml:space="preserve"><value>Flamenco</value></data>
+  <data name="Style_Klezmer" xml:space="preserve"><value>Klezmer</value></data>
+  <data name="Prog_Generate" xml:space="preserve"><value>Genereer 'n progressie</value></data>
+  <data name="Prog_Hint" xml:space="preserve"><value>Tik op 'n progressie om sy diagramme te sien; ‹ › verander die greep. ▶ speel dit, tik weer om te stop.</value></data>
+  <data name="Prog_Smooth" xml:space="preserve"><value>Gladde oorgange</value></data>
+  <data name="Nav_Tuner" xml:space="preserve"><value>Stemmer</value></data>
+  <data name="Tuner_Hint" xml:space="preserve"><value>Tik op 'n snaar om dit te hoor en net dié een te stem; Outo kies die naaste snaar.</value></data>
+  <data name="Tuner_Listening" xml:space="preserve"><value>Speel 'n snaar…</value></data>
+  <data name="Tuner_ListeningNote" xml:space="preserve"><value>Speel 'n noot…</value></data>
+  <data name="Tuner_Chromatic" xml:space="preserve"><value>Chromaties</value></data>
+  <data name="Tuner_InTune" xml:space="preserve"><value>Gestem</value></data>
+  <data name="Tuner_TuneUp" xml:space="preserve"><value>Stem hoër</value></data>
+  <data name="Tuner_TuneDown" xml:space="preserve"><value>Stem laer</value></data>
+  <data name="Tuner_Auto" xml:space="preserve"><value>Outo</value></data>
+  <data name="Tuner_MicDenied" xml:space="preserve"><value>Die stemmer het toegang tot die mikrofoon nodig.</value></data>
+  <data name="Tuner_OpenSettings" xml:space="preserve"><value>Maak instellings oop</value></data>
+  <data name="Tuner_MicError" xml:space="preserve"><value>Die mikrofoon kan nie begin word nie.</value></data>
+  <data name="Tuner_MicUsage" xml:space="preserve"><value>Die stemmer luister na jou instrument om te wys of dit gestem is.</value><comment>iOS microphone permission prompt (NSMicrophoneUsageDescription), built into the app bundle by PlatformLocales.targets</comment></data>
+  <data name="Tab_Chords" xml:space="preserve"><value>Akkoorde</value></data>
+  <data name="Tab_Favorites" xml:space="preserve"><value>Gunstelinge</value></data>
+  <data name="Tab_Theory" xml:space="preserve"><value>Teorie</value></data>
+  <data name="Tab_More" xml:space="preserve"><value>Meer</value></data>
+  <data name="Group_Tools" xml:space="preserve"><value>Gereedskap</value></data>
+  <data name="Related_Title" xml:space="preserve"><value>Sien ook</value></data>
+  <data name="Tuning_Standard" xml:space="preserve"><value>Standaard</value></data>
+  <data name="Tuning_HalfStepDown" xml:space="preserve"><value>Halftoon laer</value></data>
+  <data name="Tuning_WholeStepDown" xml:space="preserve"><value>Heeltoon laer</value></data>
+  <data name="Tuning_LowG" xml:space="preserve"><value>Lae G</value></data>
+  <data name="Tuning_UkuleleD" xml:space="preserve"><value>D-stemming</value></data>
+  <data name="Tuning_Baritone" xml:space="preserve"><value>Bariton</value></data>
+  <data name="Tuning_Tenor" xml:space="preserve"><value>Tenoor</value></data>
+  <data name="Tuning_Custom" xml:space="preserve"><value>Eie stemming</value></data>
+  <data name="Tuning_New" xml:space="preserve"><value>Eie stemming…</value></data>
+  <data name="Tuning_Edit" xml:space="preserve"><value>Wysig</value></data>
+  <data name="Tuning_Delete" xml:space="preserve"><value>Skrap</value></data>
+  <data name="Tuning_Save" xml:space="preserve"><value>Stoor</value></data>
+  <data name="Tuning_Cancel" xml:space="preserve"><value>Kanselleer</value></data>
+  <data name="Tuning_EditorHint" xml:space="preserve"><value>Tik op ▲ ▼ om 'n snaar 'n halftoon hoër of laer te stem; tik op 'n noot om dit te hoor.</value></data>
+  <data name="Settings_Capo" xml:space="preserve"><value>Kapo</value></data>
+  <data name="Capo_None" xml:space="preserve"><value>Geen kapo</value></data>
+  <data name="Capo_Fret" xml:space="preserve"><value>Fret {0}</value></data>
+  <data name="Capo_Badge" xml:space="preserve"><value>Kapo {0}</value></data>
+  <data name="Capo_Shape" xml:space="preserve"><value>Kapo op fret {0}: hou die {1}-vorm</value></data>
+  <data name="Capo_ShapeShort" xml:space="preserve"><value>{0}-vorm</value></data>
+  <data name="Key_CapoTitle" xml:space="preserve"><value>Maklikste kapoposisies</value></data>
+  <data name="Key_CapoUse" xml:space="preserve"><value>Gebruik</value></data>
+  <data name="Fretboard_Title" xml:space="preserve"><value>Op die greepbord</value></data>
+  <data name="Fretboard_Intervals" xml:space="preserve"><value>Intervalle</value></data>
+  <data name="Fretboard_Notes" xml:space="preserve"><value>Note</value></data>
+  <data name="Difficulty_Easy" xml:space="preserve"><value>Maklik</value></data>
+  <data name="Difficulty_Medium" xml:space="preserve"><value>Medium</value></data>
+  <data name="Difficulty_Hard" xml:space="preserve"><value>Moeilik</value></data>
+  <data name="Key_CapoHint" xml:space="preserve"><value>Speel die grepe wat gewys word – met die kapo klink hulle soos {0}.</value></data>
+  <data name="Fretboard_ScaleHint" xml:space="preserve"><value>Waar die note van die toonleer {0} op die nek lê. 1 is die tonika.</value></data>
+  <data name="Fretboard_ChordHint" xml:space="preserve"><value>Waar die note van die akkoord {0} op die nek lê. 1 is die grondtoon.</value></data>
+  <data name="Fretboard_ScaleOnly" xml:space="preserve"><value>Toonleer</value></data>
+  <data name="Fretboard_WholeNeck" xml:space="preserve"><value>Hele nek</value></data>
+  <data name="Fretboard_Position" xml:space="preserve"><value>Frette {0}–{1}</value></data>
+  <data name="Fretboard_ChordInScaleHint" xml:space="preserve"><value>Die note van die akkoord {0} is gemerk (1 is sy grondtoon); die kolletjies is die ander note van die toonleer {1}.</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Oor die toep</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Weergawe</value></data>
+  <data name="About_Rate" xml:space="preserve"><value>Gradeer die toep</value></data>
+  <data name="About_Forum" xml:space="preserve"><value>Ondersteuningsforum</value></data>
+  <data name="About_Email" xml:space="preserve"><value>Kontak per e-pos</value></data>
+  <data name="About_SoundCredit" xml:space="preserve"><value>Instrumentklanke</value></data>
+  <data name="About_SoundFont" xml:space="preserve"><value>klankfont</value></data>
+  <data name="About_License" xml:space="preserve"><value>Lisensie</value></data>
+  <data name="About_By" xml:space="preserve"><value>deur {0}</value></data>
+  <data name="About_PublicDomain" xml:space="preserve"><value>Publieke domein</value></data>
+  <data name="About_SoundChanges" xml:space="preserve"><value>Monsters aangepas vir hierdie toep.</value></data>
+  <data name="Nav_Metronome" xml:space="preserve"><value>Metronoom</value></data>
+  <data name="Metronome_Start" xml:space="preserve"><value>Begin</value></data>
+  <data name="Metronome_Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Metronome_Tap" xml:space="preserve"><value>Tik tempo</value></data>
+  <data name="Metronome_Beats" xml:space="preserve"><value>Slae per maat</value></data>
+  <data name="Metronome_Subdivision" xml:space="preserve"><value>Onderverdeling</value></data>
+  <data name="Metronome_Accent" xml:space="preserve"><value>Beklemtoon die eerste slag</value></data>
+  <data name="Metronome_Hint" xml:space="preserve"><value>Tik op “Tik tempo” in die maat van die musiek om sy tempo te vind. Akkoordprogressies speel teen hierdie tempo, een akkoord per maat.</value></data>
+  <data name="Prog_Tempo" xml:space="preserve"><value>Tempo</value></data>
+</root>

@@ -27,6 +27,7 @@ public class Localizer
     public static readonly (string Code, string Name, string Flag)[] Languages =
     [
         ("en", "English", "🇬🇧"),
+        ("af", "Afrikaans", "🇿🇦"),
         ("az", "Azərbaycan", "🇦🇿"),
         ("id", "Bahasa Indonesia", "🇮🇩"),
         ("ms", "Bahasa Melayu", "🇲🇾"),
