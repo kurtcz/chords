@@ -1,0 +1,24 @@
+<!-- Cross-promo graphic (1024x330) for other apps' "my other apps" dialogs, which show it at well under
+     full size: feature.svg with a smaller pick and a wider text column, so the tagline and feature line
+     can be much larger. Rendered by tools/store_listing/feature.py into branding/store/promo/<lang>.png.
+     Keep the pick in sync with the app icon. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330">
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="156" cy="165" r="420">
+      <stop offset="0" stop-color="#1B2A3D"/>
+      <stop offset="0.55" stop-color="#0A0E14"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="pick" gradientUnits="userSpaceOnUse" x1="24" y1="2" x2="60" y2="89"><stop offset="0" stop-color="#3C93EC"/><stop offset="0.48" stop-color="#0A6AC6"/><stop offset="1" stop-color="#033F80"/></linearGradient>
+    <radialGradient id="highlight" gradientUnits="userSpaceOnUse" cx="31" cy="14" r="40"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="330" fill="url(#glow)"/>
+  <g transform="translate(12 22) scale(3.2)">
+    <path fill="url(#pick)" fill-rule="evenodd" d="M44.931,1.134c-15.861,0-54.806,5.91-25.929,56.296c12.353,21.55,21.042,31.437,26.01,31.437c4.969,0,13.659-9.887,26.012-31.437C99.901,7.043,60.792,1.134,44.931,1.134z M59.65,49.304c0,3.564-4.095,4.844-6.729,4.844c-3.713,0-6.726-2.167-6.726-4.844c0-2.673,3.013-4.84,6.726-4.84c1.607,0,3.083,0.406,4.241,1.08c0,0,0-9.399,0-15.722L39.36,31.718v19.75c0,3.561-4.095,4.84-6.729,4.84c-3.714,0-6.726-2.167-6.726-4.84c0-2.678,3.011-4.844,6.726-4.844c1.607,0,3.082,0.405,4.241,1.082c0,0,0-20.322,0-21.22c0-0.898,0.759-1.094,1.24-1.145c0.485-0.053,20.292-2.163,20.292-2.163c0.93-0.061,1.247,0.36,1.247,1.454V49.304z"/>
+    <path fill="url(#highlight)" fill-rule="evenodd" d="M44.931,1.134c-15.861,0-54.806,5.91-25.929,56.296c12.353,21.55,21.042,31.437,26.01,31.437c4.969,0,13.659-9.887,26.012-31.437C99.901,7.043,60.792,1.134,44.931,1.134z M59.65,49.304c0,3.564-4.095,4.844-6.729,4.844c-3.713,0-6.726-2.167-6.726-4.844c0-2.673,3.013-4.84,6.726-4.84c1.607,0,3.083,0.406,4.241,1.08c0,0,0-9.399,0-15.722L39.36,31.718v19.75c0,3.561-4.095,4.84-6.729,4.84c-3.714,0-6.726-2.167-6.726-4.84c0-2.678,3.011-4.844,6.726-4.844c1.607,0,3.082,0.405,4.241,1.082c0,0,0-20.322,0-21.22c0-0.898,0.759-1.094,1.24-1.145c0.485-0.053,20.292-2.163,20.292-2.163c0.93-0.061,1.247,0.36,1.247,1.454V49.304z"/>
+  </g>
+  <text x="328" y="86" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="82" letter-spacing="-1">Chord Expert</text>
+  <text x="331" y="158" fill="#B8C4D2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44">Play any chord on guitar,</text>
+  <text x="331" y="214" fill="#B8C4D2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44">ukulele, banjo and more</text>
+  <text x="331" y="294" fill="#5B9BF0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" font-size="40">Tuner  ·  Metronome  ·  Harmony</text>
+</svg>
