@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>اثر {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>مالکیت عمومی</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>نمونه‌ها برای این برنامه تطبیق داده شده‌اند.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>از {0} لذت می‌برید؟</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>اگر این برنامه به نواختن شما کمک می‌کند، لطفاً لحظه‌ای برای امتیاز دادن به آن وقت بگذارید. امتیاز شما به نوازندگان دیگر کمک می‌کند آن را پیدا کنند.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>اکنون امتیاز دهید</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>بعداً یادآوری کن</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>نه، ممنون</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>مترونوم</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>شروع</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>توقف</value></data>

@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>{0} tarafından</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Kamu malı</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Örnekler bu uygulama için uyarlanmıştır.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} hoşunuza gidiyor mu?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Uygulama çalmanıza yardımcı oluyorsa lütfen onu değerlendirmek için bir dakikanızı ayırın. Değerlendirmeniz diğer müzisyenlerin onu bulmasına yardımcı olur.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Şimdi değerlendir</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Daha sonra hatırlat</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Hayır, teşekkürler</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Başlat</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Durdur</value></data>

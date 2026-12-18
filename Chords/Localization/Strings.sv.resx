@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>av {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Allmän egendom</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Samplingar anpassade för appen.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Gillar du {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Om appen hjälper dig att spela, ta gärna en stund och betygsätt den. Ditt betyg hjälper andra musiker att hitta den.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Betygsätt nu</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Påminn mig senare</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Nej tack</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Starta</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Stoppa</value></data>

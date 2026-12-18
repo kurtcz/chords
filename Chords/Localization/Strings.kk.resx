@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>авторы: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Қоғамдық игілік</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Сэмплдер осы қолданбаға бейімделген.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} ұнай ма?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Егер қолданба ойнауға көмектессе, оны бағалауға бір сәт бөліңізші. Сіздің бағаңыз басқа музыканттарға оны табуға көмектеседі.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Қазір бағалау</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Кейінірек еске салу</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Жоқ, рақмет</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Метроном</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Бастау</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Тоқтату</value></data>

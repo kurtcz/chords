@@ -47,6 +47,19 @@ namespace Chords.Models
         public string Language { get; set; }
         /// <summary>Light or dark colours, or those of the device.</summary>
         public ThemeMode Theme { get; set; } = ThemeMode.System;
+        /// <summary>Days the app was used on, counted until the rating prompt is done (see Services.RatePrompt).</summary>
+        public int UseDays { get; set; }
+        /// <summary>Last day (local date) counted in <see cref="UseDays"/>.</summary>
+        public DateTime? LastUseDay { get; set; }
+        /// <summary>Time (UTC) from which the rating prompt may show; null until the first start that counts.</summary>
+        public DateTime? RatePromptAfter { get; set; }
+        /// <summary>
+        /// <see cref="UseDays"/> the rating prompt waits for: set when the user asks to be reminded later;
+        /// null before that (the first ask's minimum applies).
+        /// </summary>
+        public int? RatePromptUseDays { get; set; }
+        /// <summary>The user rated the app or declined: the rating prompt never shows again.</summary>
+        public bool RatePromptDone { get; set; }
         public string Error { get; set; }
         /// <summary>No settings were saved yet (first run).</summary>
         [JsonIgnore]

@@ -1,0 +1,89 @@
+@* Asks the user to rate the app in the store when RatePrompt says it is time; shown a moment after the app starts
+   or comes back to the foreground. *@
+@implements IDisposable
+@inject RatePrompt Prompt
+
+@if (open)
+{
+    @* Not closed by tapping outside: only an answer decides whether and when to ask again. *@
+    <div class="rate-backdrop"></div>
+    <div class="rate-dialog" role="alertdialog" aria-modal="true" aria-labelledby="rate-title" aria-describedby="rate-text">
+        <div class="rate-stars" aria-hidden="true">
+            @for (var i = 0; i < 5; i++)
+            {
+                <Icon Name="star" />
+            }
+        </div>
+        <div id="rate-title" class="rate-title">@L["RatePrompt_Title", AppInfo.Current.Name]</div>
+        <div id="rate-text" class="rate-text">@L["RatePrompt_Text"]</div>
+        <button type="button" class="rate-button rate-primary" @onclick="Rate">@L["RatePrompt_Rate"]</button>
+        <button type="button" class="rate-button" @onclick="Later">@L["RatePrompt_Later"]</button>
+        <button type="button" class="rate-button" @onclick="Never">@L["RatePrompt_Never"]</button>
+    </div>
+}
+
+@code {
+    /// <summary>Wait after the start, so the prompt does not greet the user before the app does.</summary>
+    private static readonly TimeSpan Delay = TimeSpan.FromSeconds(5);
+
+    private readonly CancellationTokenSource cancel = new();
+    private bool open;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Prompt.Resumed += OnResumed;
+        await ShowWhenDueAsync();
+    }
+
+    private void OnResumed() => InvokeAsync(async () =>
+    {
+        await ShowWhenDueAsync();
+        StateHasChanged();
+    });
+
+    private async Task ShowWhenDueAsync()
+    {
+        if (open || !Prompt.IsDue)
+        {
+            return;
+        }
+        try
+        {
+            await Task.Delay(Delay, cancel.Token);
+        }
+        catch (TaskCanceledException)
+        {
+            return;
+        }
+        if (!open && Prompt.IsDue)
+        {
+            Prompt.Shown();
+            open = true;
+        }
+    }
+
+    private async Task Rate()
+    {
+        open = false;
+        await Prompt.RateAsync();
+    }
+
+    private void Later()
+    {
+        open = false;
+        Prompt.RemindLater();
+    }
+
+    private void Never()
+    {
+        open = false;
+        Prompt.Finish();
+    }
+
+    public void Dispose()
+    {
+        Prompt.Resumed -= OnResumed;
+        cancel.Cancel();
+        cancel.Dispose();
+    }
+}

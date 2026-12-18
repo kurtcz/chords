@@ -184,6 +184,11 @@
   <data name="About_By" xml:space="preserve"><value>作者：{0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>公有领域</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>采样已为本应用改编。</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>喜欢{0}吗？</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>如果这款应用对你的演奏有帮助，请花点时间为它评分。你的评分能帮助其他音乐人发现它。</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>立即评分</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>稍后提醒我</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>不用了，谢谢</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>节拍器</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>开始</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>停止</value></data>

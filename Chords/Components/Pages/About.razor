@@ -1,4 +1,5 @@
 @page "/about"
+@inject RatePrompt RatePrompt
 
 <TopNav Title="@L["Nav_About"]" />
 
@@ -8,8 +9,9 @@
     <div class="about-version">@L["About_Version"] @Microsoft.Maui.ApplicationModel.AppInfo.Current.VersionString</div>
 
     <div class="settings-card about-card">
-        @* Opens the app's store page, where the user can rate it (external links open outside the app). *@
-        <a class="about-row" href="@StoreUrl">
+        @* Opens the app's store page, where the user can rate it (external links open outside the app);
+           the rating prompt then no longer asks. *@
+        <a class="about-row" href="@RatePrompt.StoreUrl" @onclick="RatePrompt.Finish">
             <Icon Name="star" />
             <span class="setting-label">@L["About_Rate"]</span>
         </a>
@@ -39,13 +41,6 @@
 </div>
 
 @code {
-    /// <summary>The app's page in Google Play.</summary>
-    private const string PlayStoreUrl = "https://play.google.com/store/apps/details?id=com.tnemec.chords.android";
-    /// <summary>The app's page in the App Store (app id 6832216331), opening the review sheet.</summary>
-    private const string AppStoreUrl = "https://apps.apple.com/app/id6832216331?action=write-review";
-    /// <summary>The store page of the current platform.</summary>
-    private static string StoreUrl => OperatingSystem.IsIOS() ? AppStoreUrl : PlayStoreUrl;
-
     /// <summary>The support forum, also the support URL in both stores.</summary>
     private const string ForumUrl = "https://chordexpert.freeforums.net/";
     /// <summary>The contact address, also listed in both stores and in PRIVACY.md.</summary>

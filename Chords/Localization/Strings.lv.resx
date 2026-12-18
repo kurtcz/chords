@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>autors {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Publiskais īpašums</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Paraugi pielāgoti šai lietotnei.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Vai jums patīk {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Ja lietotne jums palīdz spēlēt, lūdzu, veltiet brīdi, lai to novērtētu. Jūsu vērtējums palīdz citiem mūziķiem to atrast.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Novērtēt tagad</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Atgādināt vēlāk</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Nē, paldies</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronoms</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Sākt</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Apturēt</value></data>

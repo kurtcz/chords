@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>ავტორი: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>საჯარო საკუთრება</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>ნიმუშები მორგებულია ამ აპისთვის.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>მოგწონთ {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>თუ აპი დაკვრაში გეხმარებათ, გთხოვთ, ერთი წუთი დაუთმოთ მის შეფასებას. თქვენი შეფასება სხვა მუსიკოსებს დაეხმარება მის პოვნაში.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>შეფასება ახლა</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>შემახსენე მოგვიანებით</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>არა, გმადლობთ</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>მეტრონომი</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>დაწყება</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>გაჩერება</value></data>

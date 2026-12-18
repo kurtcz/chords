@@ -187,6 +187,11 @@
   <data name="About_By" xml:space="preserve"><value>avtor {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Javna last</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Vzorci prilagojeni za to aplikacijo.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Vam je {0} všeč?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Če vam aplikacija pomaga pri igranju, si vzemite trenutek in jo ocenite. Vaša ocena pomaga drugim glasbenikom, da jo najdejo.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Oceni zdaj</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Opomni me pozneje</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Ne, hvala</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Zaženi</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Ustavi</value></data>

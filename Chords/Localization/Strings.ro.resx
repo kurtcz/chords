@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>de {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Domeniu public</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Mostre adaptate pentru această aplicație.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Vă place {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Dacă aplicația vă ajută să cântați, acordați-i un moment pentru a o evalua. Evaluarea dvs. îi ajută pe alți muzicieni să o găsească.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Evaluați acum</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Amintește-mi mai târziu</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Nu, mulțumesc</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Pornește</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Oprește</value></data>

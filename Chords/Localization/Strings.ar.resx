@@ -189,6 +189,11 @@
   <data name="About_By" xml:space="preserve"><value>بواسطة {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>ملكية عامة</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>تم تكييف العينات لهذا التطبيق.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>هل يعجبك {0}؟</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>إذا كان التطبيق يساعدك في العزف، فخصص لحظة لتقييمه من فضلك. يساعد تقييمك الموسيقيين الآخرين على العثور عليه.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>قيّم الآن</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>ذكّرني لاحقًا</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>لا، شكرًا</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>المترونوم</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>ابدأ</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>أوقف</value></data>

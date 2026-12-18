@@ -184,6 +184,11 @@
   <data name="About_By" xml:space="preserve"><value>của {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Phạm vi công cộng</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Các mẫu âm đã được điều chỉnh cho ứng dụng này.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Bạn thích {0} chứ?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Nếu ứng dụng giúp bạn chơi nhạc, hãy dành chút thời gian để đánh giá. Đánh giá của bạn giúp những nhạc sĩ khác tìm thấy ứng dụng.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Đánh giá ngay</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Nhắc tôi sau</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Không, cảm ơn</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Máy đếm nhịp</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Bắt đầu</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Dừng</value></data>

@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>নির্মাতা {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>পাবলিক ডোমেইন</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>নমুনাগুলো এই অ্যাপের জন্য মানিয়ে নেওয়া হয়েছে।</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} কি ভালো লাগছে?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>অ্যাপটি যদি আপনার বাজাতে সাহায্য করে, তবে অনুগ্রহ করে একটু সময় নিয়ে রেটিং দিন। আপনার রেটিং অন্য সংগীতশিল্পীদের এটি খুঁজে পেতে সাহায্য করে।</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>এখনই রেটিং দিন</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>পরে মনে করিয়ে দিন</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>না, ধন্যবাদ</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>মেট্রোনোম</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>শুরু</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>থামান</value></data>

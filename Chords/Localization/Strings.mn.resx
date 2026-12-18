@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>зохиогч {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Нийтийн өмч</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Дууны жишээг энэ аппад тохируулсан.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} танд таалагдаж байна уу?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Хэрэв апп тоглоход тань тусалж байгаа бол үнэлгээ өгөхөд түр зуур цаг гаргана уу. Таны үнэлгээ бусад хөгжимчдөд үүнийг олоход тусална.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Одоо үнэлэх</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Дараа сануулах</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Үгүй, баярлалаа</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Метроном</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Эхлүүлэх</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Зогсоох</value></data>

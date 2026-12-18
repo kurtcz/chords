@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>מאת {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>נחלת הכלל</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>הדגימות הותאמו לאפליקציה זו.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>נהנים מ-{0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>אם האפליקציה עוזרת לך לנגן, הקדש/י רגע לדרג אותה. הדירוג שלך עוזר למוזיקאים אחרים למצוא אותה.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>דרג/י עכשיו</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>הזכר/י לי מאוחר יותר</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>לא, תודה</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>מטרונום</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>התחל</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>עצור</value></data>

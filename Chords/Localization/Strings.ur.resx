@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>از {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>عوامی ملکیت</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>نمونے اس ایپ کے لیے ڈھالے گئے ہیں۔</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>کیا آپ کو {0} پسند آ رہا ہے؟</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>اگر ایپ بجانے میں آپ کی مدد کرتی ہے تو براہِ کرم اسے ریٹ کرنے کے لیے ایک لمحہ نکالیں۔ آپ کی ریٹنگ دوسرے موسیقاروں کو اسے تلاش کرنے میں مدد دیتی ہے۔</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>ابھی ریٹ کریں</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>بعد میں یاد دلائیں</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>نہیں، شکریہ</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>میٹرونوم</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>شروع</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>روکیں</value></data>

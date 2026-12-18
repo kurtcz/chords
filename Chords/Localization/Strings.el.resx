@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>από {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Δημόσιος τομέας</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Τα δείγματα προσαρμόστηκαν για την εφαρμογή.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Σας αρέσει το {0};</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Αν η εφαρμογή σάς βοηθά να παίζετε, αφιερώστε λίγο χρόνο για να την αξιολογήσετε. Η αξιολόγησή σας βοηθά άλλους μουσικούς να τη βρουν.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Αξιολόγηση τώρα</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Υπενθύμιση αργότερα</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Όχι, ευχαριστώ</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Μετρονόμος</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Έναρξη</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Διακοπή</value></data>

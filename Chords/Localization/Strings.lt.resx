@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>autorius {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Viešasis domenas</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Garso pavyzdžiai pritaikyti šiai programėlei.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Ar jums patinka {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Jei programėlė padeda jums groti, skirkite akimirką ją įvertinti. Jūsų įvertinimas padeda kitiems muzikantams ją rasti.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Įvertinti dabar</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Priminti vėliau</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Ne, ačiū</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronomas</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Pradėti</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Sustabdyti</value></data>

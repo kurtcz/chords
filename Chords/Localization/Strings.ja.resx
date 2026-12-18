@@ -184,6 +184,11 @@
   <data name="About_By" xml:space="preserve"><value>作者: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>パブリックドメイン</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>サンプルはこのアプリ用に調整しています。</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0}を気に入っていただけましたか？</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>このアプリが演奏のお役に立っているなら、少しだけお時間をいただき評価をお願いします。あなたの評価が、ほかのミュージシャンがアプリを見つける助けになります。</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>今すぐ評価</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>後で通知</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>今後表示しない</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>メトロノーム</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>開始</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>停止</value></data>

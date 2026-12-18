@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>{0} यांचे</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>सार्वजनिक डोमेन</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>नमुने या ॲपसाठी जुळवून घेतले आहेत.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>तुम्हाला {0} आवडत आहे का?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>अ‍ॅप तुम्हाला वाजवण्यात मदत करत असेल, तर कृपया त्याला रेटिंग देण्यासाठी थोडा वेळ द्या. तुमचे रेटिंग इतर संगीतकारांना ते शोधण्यास मदत करते.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>आता रेटिंग द्या</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>नंतर आठवण करा</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>नको, धन्यवाद</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>मेट्रोनोम</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>सुरू करा</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>थांबवा</value></data>

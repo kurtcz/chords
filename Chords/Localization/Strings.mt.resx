@@ -188,6 +188,11 @@
   <data name="About_By" xml:space="preserve"><value>minn {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Dominju pubbliku</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Il-kampjuni ġew adattati għal din l-app.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Qed tgawdi {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Jekk l-app tgħinek iddoqq, jekk jogħġbok ħu mument biex tikklassifikaha. Il-klassifikazzjoni tiegħek tgħin lil mużiċisti oħra jsibuha.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Ikklassifika issa</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Fakkarni aktar tard</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Le, grazzi</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronomu</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Ibda</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Waqqaf</value></data>

@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>készítette: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Közkincs</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>A minták ehhez az alkalmazáshoz lettek átalakítva.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Tetszik a(z) {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Ha az alkalmazás segít a játékban, kérjük, szánjon egy percet az értékelésére. Az értékelése segít más zenészeknek megtalálni.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Értékelés most</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Emlékeztessen később</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Nem, köszönöm</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronóm</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Indítás</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Leállítás</value></data>

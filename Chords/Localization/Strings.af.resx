@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>deur {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Publieke domein</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Monsters aangepas vir hierdie toep.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Geniet jy {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>As die app jou help speel, neem asseblief 'n oomblik om dit te gradeer. Jou gradering help ander musikante om dit te vind.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Gradeer nou</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Herinner my later</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Nee, dankie</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronoom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Begin</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Stop</value></data>

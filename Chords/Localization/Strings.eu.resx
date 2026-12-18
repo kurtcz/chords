@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>egilea: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Jabari publikoa</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Laginak aplikazio honetarako egokitu dira.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} gustatzen zaizu?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Aplikazioak jotzen laguntzen badizu, hartu une bat hura baloratzeko. Zure balorazioak beste musikari batzuei aurkitzen laguntzen die.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Baloratu orain</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Gogorarazi geroago</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Ez, eskerrik asko</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronomoa</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Hasi</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Gelditu</value></data>

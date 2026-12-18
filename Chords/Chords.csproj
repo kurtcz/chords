@@ -15,8 +15,8 @@
     <ApplicationId>com.tnemec.chords.android</ApplicationId>
     <ApplicationId Condition="$(TargetFramework.Contains('-ios'))">com.tnemec.chords.ios</ApplicationId>
     <!-- Build number: Android versionCode and iOS CFBundleVersion. Must be higher than any build uploaded to the stores before. -->
-    <ApplicationVersion>200</ApplicationVersion>
-    <ApplicationDisplayVersion>2.0</ApplicationDisplayVersion>
+    <ApplicationVersion>201</ApplicationVersion>
+    <ApplicationDisplayVersion>2.0.1</ApplicationDisplayVersion>
 
     <SupportedOSPlatformVersion Condition="$(TargetFramework.Contains('-android'))">24.0</SupportedOSPlatformVersion>
     <SupportedOSPlatformVersion Condition="$(TargetFramework.Contains('-ios'))">15.0</SupportedOSPlatformVersion>

@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>autor {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Volné dílo (public domain)</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Vzorky upraveny pro tuto aplikaci.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Líbí se vám {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Pokud vám aplikace pomáhá při hraní, věnujte prosím chvilku jejímu hodnocení. Vaše hodnocení pomůže dalším muzikantům ji najít.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Ohodnotit</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Připomenout později</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Ne, děkuji</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Spustit</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Zastavit</value></data>

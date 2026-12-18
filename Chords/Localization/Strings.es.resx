@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>de {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Dominio público</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Muestras adaptadas para esta aplicación.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>¿Te gusta {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Si la aplicación te ayuda a tocar, dedica un momento a valorarla. Tu valoración ayuda a otros músicos a encontrarla.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Valorar ahora</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Recordármelo más tarde</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>No, gracias</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metrónomo</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Iniciar</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Detener</value></data>

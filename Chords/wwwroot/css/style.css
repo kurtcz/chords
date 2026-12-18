@@ -1870,6 +1870,92 @@ h1.navbar-brand {
     }
 }
 
+/* Rating prompt (Shared/RateDialog.razor): a card in the middle of the screen over everything else. */
+.rate-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1040; /* above the title bar and the "More" sheet */
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.rate-dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 1041;
+    width: calc(100% - 48px);
+    max-width: 340px;
+    max-height: calc(100% - 48px);
+    overflow-y: auto;
+    padding: 22px 20px 14px;
+    border-radius: 14px;
+    background-color: white;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    transform: translate(-50%, -50%);
+    animation: rate-in 0.18s ease-out;
+}
+
+@keyframes rate-in {
+    from {
+        transform: translate(-50%, -50%) scale(0.94);
+        opacity: 0;
+    }
+    to {
+        transform: translate(-50%, -50%);
+        opacity: 1;
+    }
+}
+
+.rate-stars {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 10px;
+    color: #f5b301;
+}
+
+.rate-stars .icon {
+    width: 28px;
+    height: 28px;
+    fill: currentColor;
+}
+
+.rate-title {
+    margin-bottom: 8px;
+    color: #222;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.rate-text {
+    margin-bottom: 16px;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.rate-button {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: #2e6bb8;
+    font-size: 16px;
+}
+
+.rate-button.rate-primary {
+    background-color: #4d89d5;
+    color: white;
+    font-weight: bold;
+}
+
 /* ---------------------------------------------------------------------------------------------------------------
    Dark mode: .theme-dark is on <html> and on the root of the app (Layout/MainLayout.razor), see AppState.IsDark.
    The diagrams are drawn with fixed colours; the rules for them pick those colours out by their attributes.
@@ -2061,6 +2147,32 @@ html.theme-dark body {
 .theme-dark .more-sheet {
     background-color: var(--tab-bar-bg);
     box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.theme-dark .rate-backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.theme-dark .rate-dialog {
+    background-color: var(--surface-2);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.theme-dark .rate-title {
+    color: var(--text);
+}
+
+.theme-dark .rate-text {
+    color: var(--text-2);
+}
+
+.theme-dark .rate-button {
+    color: var(--accent);
+}
+
+.theme-dark .rate-button.rate-primary {
+    background-color: var(--accent);
+    color: #121212;
 }
 
 .theme-dark .more-divider {

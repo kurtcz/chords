@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>autor {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Avalik omand</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Helinäidiseid on selle rakenduse jaoks kohandatud.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Kas {0} meeldib sulle?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Kui rakendus aitab sul mängida, leia hetk selle hindamiseks. Sinu hinnang aitab teistel muusikutel selle üles leida.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Hinda kohe</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Tuleta hiljem meelde</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Ei, aitäh</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronoom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Käivita</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Peata</value></data>

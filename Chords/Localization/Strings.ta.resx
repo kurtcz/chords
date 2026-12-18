@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>{0} உருவாக்கியது</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>பொதுக் களம்</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>மாதிரிகள் இந்தச் செயலிக்காகத் தழுவப்பட்டன.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} உங்களுக்குப் பிடித்திருக்கிறதா?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>இந்த ஆப் நீங்கள் வாசிக்க உதவினால், தயவுசெய்து சிறிது நேரம் ஒதுக்கி அதை மதிப்பிடுங்கள். உங்கள் மதிப்பீடு மற்ற இசைக்கலைஞர்கள் இதைக் கண்டறிய உதவுகிறது.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>இப்போது மதிப்பிடு</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>பிறகு நினைவூட்டு</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>வேண்டாம், நன்றி</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>மெட்ரோனோம்</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>தொடங்கு</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>நிறுத்து</value></data>

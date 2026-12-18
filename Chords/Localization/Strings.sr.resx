@@ -186,6 +186,11 @@
   <data name="About_By" xml:space="preserve"><value>аутор {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Јавно добро</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Узорци прилагођени за ову апликацију.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Да ли вам се свиђа {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Ако вам апликација помаже у свирању, одвојите тренутак да је оцените. Ваша оцена помаже другим музичарима да је пронађу.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Оцени сада</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Подсети ме касније</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Не, хвала</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Метроном</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Покрени</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Заустави</value></data>

@@ -184,6 +184,11 @@
   <data name="About_By" xml:space="preserve"><value>oleh {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Domain awam</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Sampel disesuaikan untuk aplikasi ini.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Suka {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Jika aplikasi ini membantu anda bermain, sila luangkan sedikit masa untuk menilainya. Penilaian anda membantu pemuzik lain menemuinya.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Nilai sekarang</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Ingatkan saya kemudian</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Tidak, terima kasih</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Mula</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Henti</value></data>

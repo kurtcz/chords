@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>muallif: {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Jamoat mulki</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Namunalar ushbu ilova uchun moslashtirilgan.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>{0} sizga yoqyaptimi?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Agar ilova chalishingizga yordam berayotgan bo‘lsa, iltimos, uni baholash uchun bir daqiqa ajrating. Bahoingiz boshqa musiqachilarga uni topishga yordam beradi.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Hozir baholash</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Keyinroq eslatish</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Yo‘q, rahmat</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Metronom</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Boshlash</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Toʻxtatish</value></data>

@@ -184,6 +184,11 @@
   <data name="About_By" xml:space="preserve"><value>โดย {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>สาธารณสมบัติ</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>ตัวอย่างเสียงได้รับการปรับให้เหมาะกับแอปนี้</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>ชอบ {0} ไหม?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>หากแอปช่วยให้คุณเล่นดนตรีได้ดีขึ้น โปรดสละเวลาสักครู่เพื่อให้คะแนน คะแนนของคุณช่วยให้นักดนตรีคนอื่นๆ ค้นพบแอปนี้</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>ให้คะแนนเลย</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>เตือนฉันภายหลัง</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>ไม่ล่ะ ขอบคุณ</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>เมโทรนอม</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>เริ่ม</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>หยุด</value></data>

@@ -185,6 +185,11 @@
   <data name="About_By" xml:space="preserve"><value>автор {0}</value></data>
   <data name="About_PublicDomain" xml:space="preserve"><value>Обществено достояние</value></data>
   <data name="About_SoundChanges" xml:space="preserve"><value>Семплите са адаптирани за това приложение.</value></data>
+  <data name="RatePrompt_Title" xml:space="preserve"><value>Харесва ли ви {0}?</value></data>
+  <data name="RatePrompt_Text" xml:space="preserve"><value>Ако приложението ви помага да свирите, отделете момент да го оцените. Оценката ви помага на други музиканти да го намерят.</value></data>
+  <data name="RatePrompt_Rate" xml:space="preserve"><value>Оценете сега</value></data>
+  <data name="RatePrompt_Later" xml:space="preserve"><value>Напомни ми по-късно</value></data>
+  <data name="RatePrompt_Never" xml:space="preserve"><value>Не, благодаря</value></data>
   <data name="Nav_Metronome" xml:space="preserve"><value>Метроном</value></data>
   <data name="Metronome_Start" xml:space="preserve"><value>Старт</value></data>
   <data name="Metronome_Stop" xml:space="preserve"><value>Стоп</value></data>
