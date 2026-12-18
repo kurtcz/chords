@@ -1,0 +1,2 @@
+- Afrikánčina: aplikácia je teraz dostupná v afrikánčine.
+- Na šírku: stránka teraz siaha pod bočné panely, takže využíva celú šírku obrazovky.

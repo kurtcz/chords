@@ -1,0 +1,2 @@
+- Afrikaans: de app is nu beschikbaar in het Afrikaans.
+- Liggend: de pagina loopt nu door onder de zijbalken en gebruikt zo de volle schermbreedte.

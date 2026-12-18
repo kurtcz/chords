@@ -1,0 +1,2 @@
+- Afrikaans: apl kini tersedia dalam bahasa Afrikaans.
+- Landskap: halaman kini menjangkau ke bawah bar sisi supaya menggunakan seluruh lebar skrin.

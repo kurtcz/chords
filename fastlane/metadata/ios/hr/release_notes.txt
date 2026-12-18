@@ -1,0 +1,2 @@
+- Afrikaans: aplikacija je sada dostupna na afrikaansu.
+- Vodoravni prikaz: stranica se sada proteže ispod bočnih traka i koristi cijelu širinu zaslona.

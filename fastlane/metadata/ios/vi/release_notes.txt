@@ -1,0 +1,2 @@
+- Tiếng Afrikaans: ứng dụng hiện đã có bằng tiếng Afrikaans.
+- Chế độ ngang: trang giờ kéo dài xuống dưới các thanh bên nên dùng toàn bộ chiều rộng màn hình.

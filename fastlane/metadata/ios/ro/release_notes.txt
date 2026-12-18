@@ -1,0 +1,2 @@
+- Afrikaans: aplicația este acum disponibilă în afrikaans.
+- Peisaj: pagina se extinde acum sub barele laterale și folosește toată lățimea ecranului.

@@ -1,0 +1,2 @@
+- Afrikaans: aplikacja jest teraz dostępna w języku afrikaans.
+- Poziomo: strona rozciąga się teraz pod paskami bocznymi i wykorzystuje całą szerokość ekranu.

@@ -1,0 +1,2 @@
+- Afrikaans: aplikasi kini tersedia dalam bahasa Afrikaans.
+- Lanskap: halaman kini meluas ke bawah bilah samping sehingga memakai seluruh lebar layar.

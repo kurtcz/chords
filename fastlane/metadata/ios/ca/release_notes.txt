@@ -1,0 +1,2 @@
+- Afrikaans: l'aplicació ja està disponible en afrikaans.
+- Horitzontal: la pàgina ara s'estén sota les barres laterals i aprofita tota l'amplada de la pantalla.

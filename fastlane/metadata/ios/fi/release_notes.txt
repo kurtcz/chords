@@ -1,0 +1,2 @@
+- Afrikaans: sovellus on nyt saatavilla afrikaansiksi.
+- Vaakasuunta: sivu ulottuu nyt sivupalkkien alle ja käyttää koko näytön leveyden.

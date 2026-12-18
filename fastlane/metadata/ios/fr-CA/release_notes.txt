@@ -1,0 +1,2 @@
+- Afrikaans : l'application est maintenant offerte en afrikaans.
+- Paysage : la page s'étend maintenant sous les barres latérales et utilise toute la largeur de l'écran.

@@ -1,0 +1,2 @@
+- Afrikaans: l'app è ora disponibile in afrikaans.
+- Orizzontale: la pagina ora si estende sotto le barre laterali e usa tutta la larghezza dello schermo.

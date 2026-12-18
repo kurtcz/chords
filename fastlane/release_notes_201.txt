@@ -1,0 +1,288 @@
+<en-GB>
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.
+- Android edge-to-edge: the app now draws edge-to-edge on every Android version, and the deprecated system calls are gone.
+- Smaller Android app: release builds are shrunk with R8 to keep the Android download smaller.
+</en-GB>
+<ar>
+- الأفريكانية: التطبيق متوفر الآن باللغة الأفريكانية.
+- الوضع الأفقي: تمتد الصفحة الآن أسفل الأشرطة الجانبية لتستخدم عرض الشاشة بالكامل.
+- عرض من الحافة إلى الحافة على Android: يعرض التطبيق الآن المحتوى من الحافة إلى الحافة على جميع إصدارات Android، وأُزيلت استدعاءات النظام المهملة.
+- تطبيق Android أصغر: يتم تقليص إصدارات النشر باستخدام R8 لتقليل حجم التنزيل على Android.
+</ar>
+<bg>
+- Африканс: приложението вече е достъпно на африканс.
+- Хоризонтален режим: страницата вече се простира под страничните ленти и използва цялата ширина на екрана.
+- Android от край до край: приложението вече се показва от край до край на всяка версия на Android, а остарелите системни извиквания са премахнати.
+- По-малко приложение за Android: версиите се смаляват с R8, за да е по-малко изтеглянето за Android.
+</bg>
+<ca>
+- Afrikaans: l'aplicació ja està disponible en afrikaans.
+- Horitzontal: la pàgina ara s'estén sota les barres laterals i aprofita tota l'amplada de la pantalla.
+- Android de vora a vora: l'aplicació ara es mostra de vora a vora a totes les versions d'Android i s'han eliminat les crides al sistema obsoletes.
+- Aplicació d'Android més petita: les versions es redueixen amb R8 perquè la descàrrega d'Android sigui més petita.
+</ca>
+<cs-CZ>
+- Afrikánština: aplikace je nyní dostupná v afrikánštině.
+- Na šířku: stránka nyní sahá pod boční panely, takže využívá celou šířku obrazovky.
+- Android od okraje k okraji: aplikace se nyní zobrazuje od okraje k okraji ve všech verzích Androidu a zastaralá systémová volání jsou pryč.
+- Menší aplikace pro Android: vydané verze se zmenšují pomocí R8, aby bylo stahování pro Android menší.
+</cs-CZ>
+<da-DK>
+- Afrikaans: appen fås nu på afrikaans.
+- Liggende: siden strækker sig nu ind under sidebjælkerne, så den bruger hele skærmens bredde.
+- Android kant til kant: appen tegnes nu fra kant til kant på alle Android-versioner, og de forældede systemkald er væk.
+- Mindre Android-app: udgivelser formindskes med R8, så Android-downloadet bliver mindre.
+</da-DK>
+<de-DE>
+- Afrikaans: Die App ist jetzt auf Afrikaans verfügbar.
+- Querformat: Die Seite reicht jetzt unter die Seitenleisten und nutzt so die volle Bildschirmbreite.
+- Android randlos: Die App wird jetzt auf jeder Android-Version randlos dargestellt, veraltete Systemaufrufe sind entfernt.
+- Kleinere Android-App: Release-Builds werden mit R8 verkleinert, damit der Android-Download kleiner bleibt.
+</de-DE>
+<el-GR>
+- Αφρικάανς: η εφαρμογή είναι πλέον διαθέσιμη στα αφρικάανς.
+- Οριζόντια: η σελίδα εκτείνεται πλέον κάτω από τις πλαϊνές γραμμές και χρησιμοποιεί όλο το πλάτος της οθόνης.
+- Android από άκρη σε άκρη: η εφαρμογή εμφανίζεται πλέον από άκρη σε άκρη σε κάθε έκδοση Android και οι παρωχημένες κλήσεις συστήματος καταργήθηκαν.
+- Μικρότερη εφαρμογή Android: οι εκδόσεις συμπιέζονται με R8 για μικρότερη λήψη στο Android.
+</el-GR>
+<en-AU>
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.
+- Android edge-to-edge: the app now draws edge-to-edge on every Android version, and the deprecated system calls are gone.
+- Smaller Android app: release builds are shrunk with R8 to keep the Android download smaller.
+</en-AU>
+<en-CA>
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.
+- Android edge-to-edge: the app now draws edge-to-edge on every Android version, and the deprecated system calls are gone.
+- Smaller Android app: release builds are shrunk with R8 to keep the Android download smaller.
+</en-CA>
+<en-IN>
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.
+- Android edge-to-edge: the app now draws edge-to-edge on every Android version, and the deprecated system calls are gone.
+- Smaller Android app: release builds are shrunk with R8 to keep the Android download smaller.
+</en-IN>
+<en-US>
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.
+- Android edge-to-edge: the app now draws edge-to-edge on every Android version, and the deprecated system calls are gone.
+- Smaller Android app: release builds are shrunk with R8 to keep the Android download smaller.
+</en-US>
+<es-419>
+- Afrikáans: la app ya está disponible en afrikáans.
+- Horizontal: la página ahora se extiende debajo de las barras laterales y usa todo el ancho de la pantalla.
+- Android de borde a borde: la app ahora se muestra de borde a borde en todas las versiones de Android y se eliminaron las llamadas al sistema obsoletas.
+- App de Android más pequeña: las versiones se reducen con R8 para que la descarga en Android sea más pequeña.
+</es-419>
+<es-ES>
+- Afrikáans: la aplicación ya está disponible en afrikáans.
+- Horizontal: la página ahora se extiende bajo las barras laterales y aprovecha todo el ancho de la pantalla.
+- Android de borde a borde: la aplicación ahora se muestra de borde a borde en todas las versiones de Android y se han eliminado las llamadas al sistema obsoletas.
+- Aplicación de Android más pequeña: las versiones se reducen con R8 para que la descarga en Android ocupe menos.
+</es-ES>
+<es-US>
+- Afrikáans: la app ya está disponible en afrikáans.
+- Horizontal: la página ahora se extiende debajo de las barras laterales y usa todo el ancho de la pantalla.
+- Android de borde a borde: la app ahora se muestra de borde a borde en todas las versiones de Android y se eliminaron las llamadas al sistema obsoletas.
+- App de Android más pequeña: las versiones se reducen con R8 para que la descarga en Android sea más pequeña.
+</es-US>
+<et>
+- Afrikaani: rakendus on nüüd saadaval afrikaani keeles.
+- Horisontaalpaigutus: leht ulatub nüüd külgribade alla ja kasutab kogu ekraani laiust.
+- Android servast servani: rakendus kuvatakse nüüd igas Androidi versioonis servast servani ja aegunud süsteemikutsed on eemaldatud.
+- Väiksem Androidi rakendus: väljalasked tihendatakse R8-ga, et Androidi allalaadimine oleks väiksem.
+</et>
+<fi-FI>
+- Afrikaans: sovellus on nyt saatavilla afrikaansiksi.
+- Vaakasuunta: sivu ulottuu nyt sivupalkkien alle ja käyttää koko näytön leveyden.
+- Android reunasta reunaan: sovellus piirretään nyt reunasta reunaan kaikissa Android-versioissa, ja vanhentuneet järjestelmäkutsut on poistettu.
+- Pienempi Android-sovellus: julkaisuversiot pienennetään R8:lla, jotta Android-lataus on pienempi.
+</fi-FI>
+<fr-CA>
+- Afrikaans : l'application est maintenant offerte en afrikaans.
+- Paysage : la page s'étend maintenant sous les barres latérales et utilise toute la largeur de l'écran.
+- Android bord à bord : l'application s'affiche maintenant bord à bord sur toutes les versions d'Android, et les appels système obsolètes ont été retirés.
+- Application Android plus légère : les versions sont réduites avec R8 pour un téléchargement Android plus léger.
+</fr-CA>
+<fr-FR>
+- Afrikaans : l'application est désormais disponible en afrikaans.
+- Paysage : la page s'étend désormais sous les barres latérales et utilise toute la largeur de l'écran.
+- Android bord à bord : l'application s'affiche désormais bord à bord sur toutes les versions d'Android, et les appels système obsolètes ont été supprimés.
+- Application Android plus légère : les versions sont réduites avec R8 pour un téléchargement Android plus léger.
+</fr-FR>
+<hi-IN>
+- अफ़्रीकांस: ऐप अब अफ़्रीकांस में उपलब्ध है।
+- लैंडस्केप: पेज अब साइड बार के नीचे तक फैलता है, जिससे पूरी स्क्रीन की चौड़ाई इस्तेमाल होती है।
+- Android एज-टू-एज: ऐप अब हर Android वर्शन पर एज-टू-एज दिखता है, और पुराने सिस्टम कॉल हटा दिए गए हैं।
+- छोटा Android ऐप: रिलीज़ बिल्ड को R8 से छोटा किया जाता है ताकि Android डाउनलोड छोटा रहे।
+</hi-IN>
+<hr>
+- Afrikaans: aplikacija je sada dostupna na afrikaansu.
+- Vodoravni prikaz: stranica se sada proteže ispod bočnih traka i koristi cijelu širinu zaslona.
+- Android od ruba do ruba: aplikacija se sada prikazuje od ruba do ruba na svim verzijama Androida, a zastarjeli sistemski pozivi su uklonjeni.
+- Manja Android aplikacija: izdanja se smanjuju alatom R8 kako bi preuzimanje za Android bilo manje.
+</hr>
+<hu-HU>
+- Afrikaans: az alkalmazás mostantól afrikaans nyelven is elérhető.
+- Fekvő mód: az oldal mostantól az oldalsávok alá is kiterjed, így a teljes képernyőszélességet kihasználja.
+- Android széltől szélig: az alkalmazás mostantól minden Android-verzión széltől szélig jelenik meg, az elavult rendszerhívások pedig megszűntek.
+- Kisebb Android-alkalmazás: a kiadásokat R8 tömöríti, így kisebb az Android-letöltés.
+</hu-HU>
+<id>
+- Afrikaans: aplikasi kini tersedia dalam bahasa Afrikaans.
+- Lanskap: halaman kini meluas ke bawah bilah samping sehingga memakai seluruh lebar layar.
+- Android edge-to-edge: aplikasi kini tampil edge-to-edge di setiap versi Android, dan panggilan sistem usang telah dihapus.
+- Aplikasi Android lebih kecil: build rilis diperkecil dengan R8 agar unduhan Android lebih kecil.
+</id>
+<it-IT>
+- Afrikaans: l'app è ora disponibile in afrikaans.
+- Orizzontale: la pagina ora si estende sotto le barre laterali e usa tutta la larghezza dello schermo.
+- Android edge-to-edge: l'app ora viene visualizzata edge-to-edge su ogni versione di Android e le chiamate di sistema deprecate sono state rimosse.
+- App Android più leggera: le build di rilascio vengono ridotte con R8 per un download Android più leggero.
+</it-IT>
+<iw-IL>
+- אפריקאנס: האפליקציה זמינה עכשיו באפריקאנס.
+- תצוגה לרוחב: הדף נמשך עכשיו מתחת לסרגלי הצד ומנצל את כל רוחב המסך.
+- Android מקצה לקצה: האפליקציה מוצגת עכשיו מקצה לקצה בכל גרסאות Android, וקריאות המערכת שהוצאו משימוש הוסרו.
+- אפליקציית Android קטנה יותר: גרסאות ההפצה מוקטנות בעזרת R8 כדי שההורדה ב-Android תהיה קטנה יותר.
+</iw-IL>
+<ja-JP>
+- アフリカーンス語：アプリがアフリカーンス語に対応しました。
+- 横向き表示：ページがサイドバーの下まで広がり、画面の幅をすべて使うようになりました。
+- Android のエッジツーエッジ：すべての Android バージョンでエッジツーエッジ表示になり、非推奨のシステム呼び出しを廃止しました。
+- Android アプリの軽量化：リリースビルドを R8 で縮小し、Android でのダウンロードサイズを抑えました。
+</ja-JP>
+<ko-KR>
+- 아프리칸스어: 이제 앱을 아프리칸스어로 사용할 수 있습니다.
+- 가로 모드: 이제 페이지가 사이드바 아래까지 확장되어 화면 전체 너비를 사용합니다.
+- Android 전체 화면(edge-to-edge): 이제 모든 Android 버전에서 화면 가장자리까지 표시되며, 지원 중단된 시스템 호출을 제거했습니다.
+- 더 작아진 Android 앱: 릴리스 빌드를 R8로 축소하여 Android 다운로드 크기를 줄였습니다.
+</ko-KR>
+<lt>
+- Afrikanų kalba: programėlė dabar pasiekiama afrikanų kalba.
+- Gulsčias režimas: puslapis dabar tęsiasi po šoninėmis juostomis ir užima visą ekrano plotį.
+- Android nuo krašto iki krašto: programėlė dabar rodoma nuo krašto iki krašto visose Android versijose, o pasenę sistemos iškvietimai pašalinti.
+- Mažesnė Android programėlė: leidimai sumažinami su R8, kad Android atsisiuntimas būtų mažesnis.
+</lt>
+<lv>
+- Afrikandu valoda: lietotne tagad pieejama afrikandu valodā.
+- Ainavas režīms: lapa tagad stiepjas zem sānjoslām un izmanto visu ekrāna platumu.
+- Android no malas līdz malai: lietotne tagad tiek attēlota no malas līdz malai visās Android versijās, un novecojušie sistēmas izsaukumi ir noņemti.
+- Mazāka Android lietotne: laidieni tiek samazināti ar R8, lai Android lejupielāde būtu mazāka.
+</lv>
+<ms>
+- Afrikaans: apl kini tersedia dalam bahasa Afrikaans.
+- Landskap: halaman kini menjangkau ke bawah bar sisi supaya menggunakan seluruh lebar skrin.
+- Android tepi ke tepi: apl kini dipaparkan dari tepi ke tepi pada setiap versi Android, dan panggilan sistem yang lapuk telah dibuang.
+- Apl Android lebih kecil: binaan keluaran dikecilkan dengan R8 supaya muat turun Android lebih kecil.
+</ms>
+<nl-NL>
+- Afrikaans: de app is nu beschikbaar in het Afrikaans.
+- Liggend: de pagina loopt nu door onder de zijbalken en gebruikt zo de volle schermbreedte.
+- Android van rand tot rand: de app wordt nu op elke Android-versie van rand tot rand weergegeven en verouderde systeemaanroepen zijn verdwenen.
+- Kleinere Android-app: releases worden met R8 verkleind, zodat de Android-download kleiner blijft.
+</nl-NL>
+<no-NO>
+- Afrikaans: appen er nå tilgjengelig på afrikaans.
+- Liggende: siden strekker seg nå inn under sidefeltene, slik at den bruker hele skjermbredden.
+- Android kant til kant: appen vises nå fra kant til kant på alle Android-versjoner, og de utdaterte systemkallene er fjernet.
+- Mindre Android-app: utgivelser krympes med R8 slik at Android-nedlastingen blir mindre.
+</no-NO>
+<pl-PL>
+- Afrikaans: aplikacja jest teraz dostępna w języku afrikaans.
+- Poziomo: strona rozciąga się teraz pod paskami bocznymi i wykorzystuje całą szerokość ekranu.
+- Android od krawędzi do krawędzi: aplikacja wyświetla się teraz od krawędzi do krawędzi w każdej wersji Androida, a przestarzałe wywołania systemowe zostały usunięte.
+- Mniejsza aplikacja na Androida: wersje są zmniejszane narzędziem R8, by pobieranie na Androidzie było mniejsze.
+</pl-PL>
+<pt-BR>
+- Africâner: o app agora está disponível em africâner.
+- Paisagem: a página agora se estende sob as barras laterais e usa toda a largura da tela.
+- Android de ponta a ponta: o app agora é exibido de ponta a ponta em todas as versões do Android, e as chamadas de sistema obsoletas foram removidas.
+- App Android menor: as versões são reduzidas com R8 para deixar o download no Android menor.
+</pt-BR>
+<pt-PT>
+- Africânder: a aplicação está agora disponível em africânder.
+- Horizontal: a página estende-se agora por baixo das barras laterais e usa toda a largura do ecrã.
+- Android de ponta a ponta: a aplicação é agora apresentada de ponta a ponta em todas as versões do Android, e as chamadas de sistema obsoletas foram removidas.
+- Aplicação Android mais pequena: as versões são reduzidas com R8 para que a transferência no Android seja mais pequena.
+</pt-PT>
+<ro>
+- Afrikaans: aplicația este acum disponibilă în afrikaans.
+- Peisaj: pagina se extinde acum sub barele laterale și folosește toată lățimea ecranului.
+- Android de la margine la margine: aplicația se afișează acum de la margine la margine pe orice versiune Android, iar apelurile de sistem învechite au fost eliminate.
+- Aplicație Android mai mică: versiunile sunt micșorate cu R8, pentru o descărcare Android mai mică.
+</ro>
+<ru-RU>
+- Африкаанс: приложение теперь доступно на африкаанс.
+- Альбомная ориентация: страница теперь заходит под боковые панели и занимает всю ширину экрана.
+- Android от края до края: приложение теперь отображается от края до края во всех версиях Android, устаревшие системные вызовы удалены.
+- Меньший размер на Android: релизные сборки сжимаются с помощью R8, чтобы загрузка на Android была меньше.
+</ru-RU>
+<sk>
+- Afrikánčina: aplikácia je teraz dostupná v afrikánčine.
+- Na šírku: stránka teraz siaha pod bočné panely, takže využíva celú šírku obrazovky.
+- Android od okraja po okraj: aplikácia sa teraz zobrazuje od okraja po okraj vo všetkých verziách Androidu a zastarané systémové volania sú preč.
+- Menšia aplikácia pre Android: vydania sa zmenšujú pomocou R8, aby bolo sťahovanie pre Android menšie.
+</sk>
+<sl>
+- Afrikanščina: aplikacija je zdaj na voljo v afrikanščini.
+- Ležeče: stran se zdaj razteza pod stranske vrstice in izkoristi celotno širino zaslona.
+- Android od roba do roba: aplikacija se zdaj prikazuje od roba do roba v vseh različicah Androida, zastareli sistemski klici pa so odstranjeni.
+- Manjša aplikacija za Android: izdaje se zmanjšajo z R8, da je prenos za Android manjši.
+</sl>
+<sr>
+- Африканс: апликација је сада доступна на африкансу.
+- Положени приказ: страница се сада простире испод бочних трака и користи целу ширину екрана.
+- Android од ивице до ивице: апликација се сада приказује од ивице до ивице на свим верзијама Android-а, а застарели системски позиви су уклоњени.
+- Мања Android апликација: издања се смањују помоћу R8 да би преузимање на Android-у било мање.
+</sr>
+<sv-SE>
+- Afrikaans: appen finns nu på afrikaans.
+- Liggande: sidan sträcker sig nu in under sidofälten och använder hela skärmbredden.
+- Android kant till kant: appen visas nu kant till kant på alla Android-versioner, och de föråldrade systemanropen är borta.
+- Mindre Android-app: versioner krymps med R8 så att Android-nedladdningen blir mindre.
+</sv-SE>
+<th>
+- ภาษาแอฟริกานส์: แอปรองรับภาษาแอฟริกานส์แล้ว
+- แนวนอน: หน้าเพจขยายไปใต้แถบด้านข้าง จึงใช้ความกว้างเต็มหน้าจอ
+- Android แบบเต็มขอบจอ: แอปแสดงผลเต็มขอบจอในทุกเวอร์ชันของ Android แล้ว และนำการเรียกระบบที่เลิกใช้แล้วออก
+- แอป Android เล็กลง: บิลด์รุ่นเผยแพร่ถูกย่อขนาดด้วย R8 เพื่อให้ดาวน์โหลดบน Android มีขนาดเล็กลง
+</th>
+<tr-TR>
+- Afrikaanca: uygulama artık Afrikaanca olarak kullanılabilir.
+- Yatay mod: sayfa artık yan çubukların altına uzanır ve ekranın tüm genişliğini kullanır.
+- Android kenardan kenara: uygulama artık her Android sürümünde kenardan kenara görüntülenir ve kullanımdan kaldırılmış sistem çağrıları kaldırıldı.
+- Daha küçük Android uygulaması: sürüm derlemeleri R8 ile küçültülerek Android indirmesi küçük tutulur.
+</tr-TR>
+<uk>
+- Африкаанс: застосунок тепер доступний мовою африкаанс.
+- Альбомна орієнтація: сторінка тепер заходить під бічні панелі й займає всю ширину екрана.
+- Android від краю до краю: застосунок тепер відображається від краю до краю в усіх версіях Android, а застарілі системні виклики прибрано.
+- Менший застосунок для Android: релізні збірки стискаються за допомогою R8, щоб завантаження на Android було меншим.
+</uk>
+<vi>
+- Tiếng Afrikaans: ứng dụng hiện đã có bằng tiếng Afrikaans.
+- Chế độ ngang: trang giờ kéo dài xuống dưới các thanh bên nên dùng toàn bộ chiều rộng màn hình.
+- Android tràn viền: ứng dụng giờ hiển thị tràn viền trên mọi phiên bản Android và các lệnh gọi hệ thống đã lỗi thời đã được loại bỏ.
+- Ứng dụng Android nhỏ hơn: bản phát hành được thu gọn bằng R8 để dung lượng tải xuống trên Android nhỏ hơn.
+</vi>
+<zh-CN>
+- 南非荷兰语：应用现已支持南非荷兰语。
+- 横屏：页面现在延伸到侧边栏下方，充分利用整个屏幕宽度。
+- Android 边到边显示：应用现在在所有 Android 版本上均采用边到边显示，并移除了已弃用的系统调用。
+- 更小的 Android 应用：发布版本使用 R8 压缩，让 Android 下载体积更小。
+</zh-CN>
+<zh-HK>
+- 南非荷蘭文：應用程式現已提供南非荷蘭文版本。
+- 橫向模式：頁面現在延伸至側邊欄下方，充分利用整個螢幕闊度。
+- Android 全螢幕顯示：應用程式現在於所有 Android 版本上以邊到邊方式顯示，並移除了已淘汰的系統呼叫。
+- 更細的 Android 應用程式：正式版本以 R8 壓縮，令 Android 下載體積更細。
+</zh-HK>
+<zh-TW>
+- 南非荷蘭文：應用程式現已提供南非荷蘭文版本。
+- 橫向模式：頁面現在會延伸到側邊欄下方，充分利用整個螢幕寬度。
+- Android 邊到邊顯示：應用程式現在在所有 Android 版本上都以邊到邊方式顯示，並移除了已淘汰的系統呼叫。
+- 更小的 Android 應用程式：正式版本使用 R8 縮減，讓 Android 下載容量更小。
+</zh-TW>

@@ -1,0 +1,2 @@
+- Afrikaanca: uygulama artık Afrikaanca olarak kullanılabilir.
+- Yatay mod: sayfa artık yan çubukların altına uzanır ve ekranın tüm genişliğini kullanır.

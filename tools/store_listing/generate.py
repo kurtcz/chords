@@ -8,6 +8,8 @@ Writes:
   fastlane/metadata/android/<play-locale>/images/phoneScreenshots/*.png  (the same English
     branding/store/google-play-phone/*.png in every locale; git-ignored copies)
   fastlane/metadata/ios/<asc-locale>/{name,subtitle,promotional_text,keywords,description}.txt
+  fastlane/screenshots/<asc-locale>/*.png  (the same English branding/store/app-store-* screenshots
+    in every locale, numbered in ASC_SHOT_ORDER; git-ignored copies)
 
 Run from anywhere:  python3 tools/store_listing/generate.py
 """
@@ -21,6 +23,12 @@ ROOT = HERE.parent.parent
 OUT = ROOT / "fastlane" / "metadata"
 FEATURE_DIR = ROOT / "branding" / "store" / "google-play-feature"
 PHONE_DIR = ROOT / "branding" / "store" / "google-play-phone"
+SHOTS_OUT = ROOT / "fastlane" / "screenshots"
+
+# App Store screenshot sets (deliver tells the devices apart by pixel size) and the order they
+# appear in on the store: deliver uploads each device's screenshots sorted by file name.
+ASC_SHOT_DIRS = ["app-store-iphone-6.9", "app-store-iphone-6.3", "app-store-ipad-13"]
+ASC_SHOT_ORDER = ["chord", "tuner", "metronome", "shape", "key", "circle", "progressions", "settings"]
 
 # language -> (Google Play locales, App Store Connect locales)
 LOCALES = {
@@ -133,8 +141,19 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit(1)
+    # What's New is written per release, not generated: keep it across regeneration.
+    notes = {f.parent.name: f.read_text(encoding="utf-8") for f in (OUT / "ios").glob("*/release_notes.txt")}
     for sub in ("android", "ios"):
         shutil.rmtree(OUT / sub, ignore_errors=True)
+    shutil.rmtree(SHOTS_OUT, ignore_errors=True)
+    asc_shots = []
+    for folder in ASC_SHOT_DIRS:
+        pngs = {p.stem.split("-", 1)[1]: p for p in (ROOT / "branding" / "store" / folder).glob("*.png")}
+        if sorted(pngs) != sorted(ASC_SHOT_ORDER):
+            sys.exit(f"{folder}: screenshots {sorted(pngs)} do not match ASC_SHOT_ORDER")
+        device = folder.removeprefix("app-store-")
+        for i, name in enumerate(ASC_SHOT_ORDER, 1):
+            asc_shots.append((pngs[name], f"{i:02d}-{name}-{device}.png"))
     for lang, (play, asc) in LOCALES.items():
         d = listings[lang]
         for loc in play:
@@ -160,6 +179,13 @@ def main():
             write(base / "description.txt", d["desc"])
             write(base / "privacy_url.txt", PRIVACY_URL)
             write(base / "support_url.txt", SUPPORT_URL)
+            if loc in notes:
+                write(base / "release_notes.txt", notes[loc])
+            # Every locale gets its own copy, so none falls back to the primary language's set.
+            shots = SHOTS_OUT / loc
+            shots.mkdir(parents=True, exist_ok=True)
+            for src, name in asc_shots:
+                shutil.copyfile(src, shots / name)
     plays = sum(len(p) for p, _ in LOCALES.values())
     ascs = sum(len(a) for _, a in LOCALES.values())
     print(f"{len(listings)} languages -> {plays} Google Play and {ascs} App Store locales in {OUT}")

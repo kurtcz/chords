@@ -1,0 +1,2 @@
+- Africâner: o app agora está disponível em africâner.
+- Paisagem: a página agora se estende sob as barras laterais e usa toda a largura da tela.

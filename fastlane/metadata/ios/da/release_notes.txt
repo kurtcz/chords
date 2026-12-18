@@ -1,0 +1,2 @@
+- Afrikaans: appen fås nu på afrikaans.
+- Liggende: siden strækker sig nu ind under sidebjælkerne, så den bruger hele skærmens bredde.

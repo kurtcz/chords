@@ -1,0 +1,2 @@
+- Afrikaans: the app is now available in Afrikaans.
+- Landscape: the page now extends under the side bars, so it uses the full screen width.

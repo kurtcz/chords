@@ -1,0 +1,2 @@
+- Africânder: a aplicação está agora disponível em africânder.
+- Horizontal: a página estende-se agora por baixo das barras laterais e usa toda a largura do ecrã.

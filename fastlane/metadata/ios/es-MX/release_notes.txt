@@ -1,0 +1,2 @@
+- Afrikáans: la app ya está disponible en afrikáans.
+- Horizontal: la página ahora se extiende debajo de las barras laterales y usa todo el ancho de la pantalla.

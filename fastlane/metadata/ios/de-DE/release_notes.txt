@@ -1,0 +1,2 @@
+- Afrikaans: Die App ist jetzt auf Afrikaans verfügbar.
+- Querformat: Die Seite reicht jetzt unter die Seitenleisten und nutzt so die volle Bildschirmbreite.

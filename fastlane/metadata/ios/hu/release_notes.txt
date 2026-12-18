@@ -1,0 +1,2 @@
+- Afrikaans: az alkalmazás mostantól afrikaans nyelven is elérhető.
+- Fekvő mód: az oldal mostantól az oldalsávok alá is kiterjed, így a teljes képernyőszélességet kihasználja.
